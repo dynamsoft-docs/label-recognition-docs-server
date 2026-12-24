@@ -34,6 +34,9 @@ class RecognizedTextLinesUnit : IntermediateResultUnit, IEnumerable<RecognizedTe
 | [`RemoveRecognizedTextLine`](#removerecognizedtextline) | Removes the recognized text line at the specified index. |
 | [`AddRecognizedTextLine`](#addrecognizedtextline) | Adds a recognized text line. |
 | [`SetRecognizedTextLine`](#setrecognizedtextline) | Sets the recognized text line at the specified index. |
+| [`Clone`](#clone) | Creates a copy of the intermediate result unit. |
+| [`Count`](#count) | Gets the number of recognized text lines in the collection. |
+| [`This`](#this) | Gets the recognized text line at the specified index. |
 
 
 ### GetCount
@@ -109,7 +112,7 @@ void RemoveRecognizedTextLine(int index)
 Adds a recognized text line.
 
 ```csharp
-void AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
+void AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
@@ -127,7 +130,7 @@ void AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[
 Sets the recognized text line at the specified index.
 
 ```csharp
-void SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
+void SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
@@ -141,3 +144,39 @@ void SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLi
 **See Also**
 
 [RecognizedTextLineElement]({{ site.dlr_dotnet_api }}recognized-text-line-element.html)
+
+### Clone
+
+Creates a copy of the intermediate result unit.
+
+```csharp
+RecognizedTextLinesUnit Clone()
+```
+
+**Return Value**
+
+Returns a copy of the intermediate result unit.
+
+### Count
+
+Gets the number of recognized text lines in the collection.
+
+```csharp
+int Count { get; }
+```
+
+### This
+
+Gets the recognized text line at the specified index.
+
+```csharp
+RecognizedTextLineElement this[int index] { get; }
+```
+
+**Parameters**
+
+`[in] index` The index of the recognized text line.
+
+**Return Value**
+
+Returns the `RecognizedTextLineElement` object at the specified index.

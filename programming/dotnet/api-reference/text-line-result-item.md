@@ -36,6 +36,7 @@ public class TextLineResultItem : CapturedResultItem
 | [`GetSpecificationName`](#getspecificationname) | Gets the name of the text line specification that generated this item.|
 | [`GetRawText`](#getrawtext) | Gets the recognized raw text, excluding any concatenation separators.|
 | [`SetLocation`](#setlocation) | Sets the location of the text line.|
+| [`Clone`](#clone) | Creates a copy of the captured result item. |
 
 ### GetText
 
@@ -154,12 +155,12 @@ Returns the recognized raw text, excluding any concatenation separators.
 Sets the location of the text line.
 
 ```csharp
-int SetLocation(Quadrilateral location)
+int SetLocation(Quadrilateral quad)
 ```
 
 **Parameters**
 
-`[in] location` The location of the text line.
+`[in] quad` The location of the text line.
 
 **Return value**
 
@@ -169,3 +170,14 @@ Returns 0 if successful; otherwise returns an error code.
 
 [Quadrilateral]({{ site.dcvb_dotnet_api }}core/basic-classes/quadrilateral.html)
 
+### Clone
+
+Creates a copy of the captured result item.
+
+```csharp
+TextLineResultItem Clone()
+```
+
+**Return Value**
+
+Returns a copy of the captured result item.

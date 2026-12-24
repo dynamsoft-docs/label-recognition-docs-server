@@ -30,6 +30,8 @@ public class RecognizedTextLinesResult : CapturedResultBase, IEnumerable<TextLin
 | [`GetItems`](#getitems) | Gets all the text line result items. |
 | [`GetItemsCount`](#getitemscount) | Gets the number of text line result items in current result object. |
 | [`GetItem`](#getitem) | Gets a specific text line result item. |
+| [`Count`](#count) | Gets the number of text line result items in the collection. |
+| [`This`](#this) | Gets the text line result item at the specified index. |
 
 ### GetItems
 
@@ -78,3 +80,27 @@ Returns the specific text line result item.
 **See Also**
 
 [TextLineResultItem]({{ site.dlr_dotnet_api }}text-line-result-item.html)
+
+### Count
+
+Gets the number of text line result items in the collection.
+
+```csharp
+int Count { get; }
+```
+
+### This
+
+Gets the text line result item at the specified index.
+
+```csharp
+TextLineResultItem this[int index] { get; }
+```
+
+**Parameters**
+
+`[in] index` The index of the text line result item.
+
+**Return Value**
+
+Returns the `TextLineResultItem` object at the specified index.

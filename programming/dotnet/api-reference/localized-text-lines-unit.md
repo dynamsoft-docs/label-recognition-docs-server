@@ -39,6 +39,11 @@ class LocalizedTextLinesUnit : IntermediateResultUnit, IEnumerable<LocalizedText
 | [`AddAuxiliaryRegionElement`](#addauxiliaryregionelement) | Adds a new auxiliary region element to this unit. |
 | [`RemoveAuxiliaryRegionElement`](#removeauxiliaryregionelement) | Removes the auxiliary region element at the specified index. |
 | [`RemoveAllAuxiliaryRegionElements`](#removeallauxiliaryregionelements) | Removes all auxiliary region elements from this unit. |
+| [`Clone`](#clone) | Creates a copy of the intermediate result unit. |
+| [`Count`](#count) | Gets the number of localized text lines in the collection. |
+| [`This`](#this) | Gets the localized text line at the specified index. |
+| [`GetAuxiliaryRegionElementsCount`](#getauxiliaryregionelementscount) | Gets the number of auxiliary region elements. |
+| [`GetAuxiliaryRegionElement`](#getauxiliaryregionelement) | Gets the auxiliary region element at the specified index. |
 
 ### GetCount
 
@@ -113,7 +118,7 @@ void RemoveLocalizedTextLine(int index)
 Adds a localized text line.
 
 ```csharp
-void AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
+void AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
@@ -131,7 +136,7 @@ void AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] m
 Sets the localized text line at the specified index.
 
 ```csharp
-void SetLocalizedTextLine(int index, LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
+void SetLocalizedTextLine(int index, LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
@@ -171,14 +176,14 @@ Introduced in Dynamsoft Capture Vision version 3.4.1000.
 Sets or replaces the auxiliary region element at the specified index.
 
 ```csharp
-int SetAuxiliaryRegionElement(int index, AuxiliaryRegionElement element, double[] matrixToOriginalImage)
+int SetAuxiliaryRegionElement(int index, AuxiliaryRegionElement auxiliaryRegionElement, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
 
 `[in] index` The zero-based index where the element should be set.
 
-`[in] element` The auxiliary region element to set.
+`[in] auxiliaryRegionElement` The auxiliary region element to set.
 
 `[in] matrixToOriginalImage` The transformation matrix from the current image to the original image.
 
@@ -199,12 +204,12 @@ Introduced in Dynamsoft Capture Vision version 3.4.1000.
 Adds a new auxiliary region element to this unit.
 
 ```csharp
-int AddAuxiliaryRegionElement(AuxiliaryRegionElement element, double[] matrixToOriginalImage)
+int AddAuxiliaryRegionElement(AuxiliaryRegionElement auxiliaryRegionElement, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
 
-`[in] element` The auxiliary region element to add.
+`[in] auxiliaryRegionElement` The auxiliary region element to add.
 
 `[in] matrixToOriginalImage` The transformation matrix from the current image to the original image.
 
@@ -252,3 +257,66 @@ void RemoveAllAuxiliaryRegionElements()
 
 Introduced in Dynamsoft Capture Vision version 3.4.1000.
 
+### Clone
+
+Creates a copy of the intermediate result unit.
+
+```csharp
+LocalizedTextLinesUnit Clone()
+```
+
+**Return Value**
+
+Returns a copy of the intermediate result unit.
+
+### Count
+
+Gets the number of localized text lines in the collection.
+
+```csharp
+int Count { get; }
+```
+
+### This
+
+Gets the localized text line at the specified index.
+
+```csharp
+LocalizedTextLineElement this[int index] { get; }
+```
+
+**Parameters**
+
+`[in] index` The index of the localized text line.
+
+**Return Value**
+
+Returns the `LocalizedTextLineElement` object at the specified index.
+
+### GetAuxiliaryRegionElementsCount
+
+Gets the number of auxiliary region elements.
+
+```csharp
+int GetAuxiliaryRegionElementsCount()
+```
+
+**Return Value**
+
+Returns the number of auxiliary region elements.
+
+### GetAuxiliaryRegionElement
+
+Gets the auxiliary region element at the specified index.
+
+```csharp
+AuxiliaryRegionElement GetAuxiliaryRegionElement(int index)
+```
+
+**Parameters**
+
+`[in] index` The index of the auxiliary region element.
+
+**Return Value**
+
+Returns the `AuxiliaryRegionElement` object at the specified index.

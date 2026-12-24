@@ -34,6 +34,9 @@ class RawTextLinesUnit : IntermediateResultUnit, IEnumerable<RawTextLine>
 | [`RemoveRawTextLine`](#removerawtextline) | Removes the raw text line at the specified index.|
 | [`AddRawTextLine`](#addrawtextline) | Adds a raw text line.|
 | [`SetRawTextLine`](#setrawtextline) | Sets the raw text line at the specified index.|
+| [`Clone`](#clone) | Creates a copy of the intermediate result unit. |
+| [`Count`](#count) | Gets the number of raw text lines in the collection. |
+| [`This`](#this) | Gets the raw text line at the specified index. |
 
 ### GetCount
 
@@ -112,12 +115,12 @@ Returns 0 if successful, otherwise returns a negative value.
 Adds a raw text line.
 
 ```csharp
-int AddRawTextLine(RawTextLine textline, double[] matrixToOriginalImage = null)
+int AddRawTextLine(RawTextLine textLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
 
-`[in] textline` The raw text line to add.
+`[in] textLine` The raw text line to add.
 
 `[in] matrixToOriginalImage` The matrix to original image.
 
@@ -134,14 +137,14 @@ Returns 0 if successful, otherwise returns a negative value.
 Sets the raw text line at the specified index.
 
 ```csharp
-int SetRawTextLine(int index, RawTextLine textline, double[] matrixToOriginalImage = null)
+int SetRawTextLine(int index, RawTextLine textLine, double[] matrixToOriginalImage = null)
 ```
 
 **Parameters**
 
 `[in] index` The index of the raw text line to set.
 
-`[in] textline` The raw text line to set.
+`[in] textLine` The raw text line to set.
 
 `[in] matrixToOriginalImage` The matrix to original image.
 
@@ -152,3 +155,39 @@ Returns 0 if successful, otherwise returns a negative value.
 **See Also**
 
 [RawTextLine]({{ site.dlr_dotnet_api }}raw-text-line.html)
+
+### Clone
+
+Creates a copy of the intermediate result unit.
+
+```csharp
+RawTextLinesUnit Clone()
+```
+
+**Return Value**
+
+Returns a copy of the intermediate result unit.
+
+### Count
+
+Gets the number of raw text lines in the collection.
+
+```csharp
+int Count { get; }
+```
+
+### This
+
+Gets the raw text line at the specified index.
+
+```csharp
+RawTextLine this[int index] { get; }
+```
+
+**Parameters**
+
+`[in] index` The index of the raw text line.
+
+**Return Value**
+
+Returns the `RawTextLine` object at the specified index.

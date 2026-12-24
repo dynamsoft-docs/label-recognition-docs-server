@@ -31,6 +31,8 @@ class BufferedCharacterItemSet : IEnumerable<BufferedCharacterItem>
 | [`GetCharacterClustersCount`](#getcharacterclusterscount) | Gets the number of character clusters in the buffered item set.|
 | [`GetCharacterCluster`](#getcharactercluster) | Gets the character cluster at the specified index.|
 | [`GetCharacterClusters`](#getcharacterclusters) | Gets all the character clusters.|
+| [`Count`](#count) | Gets the number of buffered character items in the collection. |
+| [`This`](#this) | Gets the buffered character item at the specified index. |
 
 ### GetItemsCount
 
@@ -128,3 +130,26 @@ Returns all the character clusters.
 
 [CharacterCluster]({{ site.dlr_dotnet_api }}character-cluster.html)
 
+### Count
+
+Gets the number of buffered character items in the collection.
+
+```csharp
+int Count { get; }
+```
+
+### This
+
+Gets the buffered character item at the specified index.
+
+```csharp
+BufferedCharacterItem this[int index] { get; }
+```
+
+**Parameters**
+
+`[in] index` The index of the buffered character item.
+
+**Return Value**
+
+Returns the `BufferedCharacterItem` object at the specified index.
