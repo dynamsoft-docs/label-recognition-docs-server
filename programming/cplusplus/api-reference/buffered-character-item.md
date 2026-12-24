@@ -49,7 +49,7 @@ Returns the buffered character value.
 Gets the image data of the buffered character.
 
 ```cpp
-virtual const CImageData* GetImage() const = 0;
+virtual CImageData* GetImage() const = 0;
 ```
 
 **Return value**

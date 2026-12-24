@@ -186,24 +186,32 @@ Returns 0 if successful; otherwise returns an error code.
 Set the row number of the text line within the image.
 
 ```cpp
-void SetRowNumber(int rowNumber)
+int SetRowNumber(int rowNumber)
 ```
 
 **Parameters**
 
 `[in] rowNumber` The row number of the text line within the image.
 
+**Return value**
+
+Returns 0 if successful; otherwise returns an error code.
+
 ### SetSpecificationName
 
 Sets the name of the text line specification that generated this element.
 
 ```cpp
-void SetSpecificationName(const char* specificationName)
+int SetSpecificationName(const char* specificationName)
 ```
 
 **Parameters**
 
 `[in] specificationName` The name of the text line specification.
+
+**Return value**
+
+Returns 0 if successful; otherwise returns an error code.
 
 ### Release
 
