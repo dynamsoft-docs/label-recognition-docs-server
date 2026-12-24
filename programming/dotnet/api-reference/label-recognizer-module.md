@@ -17,7 +17,7 @@ The `LabelRecognizerModule` class defines general functions in the label recogni
 
 
 ```csharp
-public class LabelRecognizerModule 
+public static class LabelRecognizerModule 
 ```
 
 ## Methods
