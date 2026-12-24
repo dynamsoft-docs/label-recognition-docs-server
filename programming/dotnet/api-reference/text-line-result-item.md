@@ -34,7 +34,7 @@ public class TextLineResultItem : CapturedResultItem
 | [`GetCharacterResultsCount`](#getcharacterresultscount) | Gets the number of individual character recognition results in the line.|
 | [`GetCharacterResult`](#getcharacterresult) | Gets the character recognition result at the specified index.|
 | [`GetSpecificationName`](#getspecificationname) | Gets the name of the text line specification that generated this item.|
-| [`GetRawText`](#GetRawText) | Gets the recognized raw text, excluding any concatenation separators.|
+| [`GetRawText`](#getrawtext) | Gets the recognized raw text, excluding any concatenation separators.|
 | [`SetLocation`](#setlocation) | Sets the location of the text line.|
 
 ### GetText
