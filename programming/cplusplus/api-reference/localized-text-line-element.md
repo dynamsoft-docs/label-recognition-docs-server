@@ -32,6 +32,7 @@ class CLocalizedTextLineElement : public CRegionObjectElement
 | [`GetCharacterQuadsCount`](#getcharacterquadscount) | Gets the number of character quads in the text line.|
 | [`GetCharacterQuad`](#getcharacterquad) | Gets the quadrilateral of a specific character in the text line. |
 | [`GetRowNumber`](#getrownumber) | Gets the row number of the text line. |
+| [`SetLocation`](#setlocation) | Sets the location of the text line. |
 | **Methods Inherited from [CRegionObjectElement]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html):** | |
 | [`GetLocation`]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html#getlocation) | Gets the location of the region object element. |
 | [`GetReferencedElement`]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html#getreferencedelement) | Gets a pointer to a referenced region object element. |
@@ -81,3 +82,19 @@ int GetRowNumber() const
 **Return value**
 
 Returns the row number of the text line.
+
+### SetLocation
+
+Sets the location of the localized text line element.
+
+```cpp
+virtual int SetLocation(const CQuadrilateral& location) = 0;
+```
+
+**Parameters**
+
+`[in] location` The location of the localized text line element.
+
+**Return value**
+
+Returns 0 if successful, otherwise returns an error code.

@@ -36,6 +36,8 @@ class CRecognizedTextLineElement : public CRegionObjectElement
 | [`GetRowNumber`](#getrownumber) | Gets the row number of the text line within the image. |
 | [`GetSpecificationName`](#getspecificationname) | Gets the name of the text line specification that generated this element. |
 | [`GetRawText`](#getrawtext) | Gets the recognized raw text, excluding any concatenation separators. |
+| [`SetText`](#settext) | Sets the recognized text. |
+| [`SetLocation`](#setlocation) | Sets the location of the text line. |
 | **Methods Inherited from [CRegionObjectElement]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html):** | |
 | [`GetLocation`]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html#getlocation) | Gets the location of the region object element. |
 | [`GetReferencedElement`]({{ site.dcvb_cpp_api }}core/intermediate-results/region-object-element.html#getreferencedelement) | Gets a pointer to a referenced region object element. |
@@ -132,3 +134,31 @@ virtual const char* GetRawText() const = 0;
 **Return value**
 
 Returns a pointer to the recognized raw text.
+
+### SetText
+
+Sets the recognized text.
+
+```cpp
+virtual void SetText(const char* text) = 0;
+```
+
+**Parameters**
+
+`[in] text` The text to be set.
+
+### SetLocation
+
+Sets the location of the recognized text line element.
+
+```cpp
+virtual int SetLocation(const CQuadrilateral& location) = 0;
+```
+
+**Parameters**
+
+`[in] location` The location of the recognized text line element.
+
+**Return value**
+
+Returns 0 if successful, otherwise returns an error code.
