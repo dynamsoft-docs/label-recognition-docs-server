@@ -79,7 +79,7 @@ Specifies the threshold for the image shrinking.
 
 **Remarks**
 
-If the shorter edge size is larger than the given threshold value, the library will calculate the required height and width of the target image and shrink the image to that size before further operation. Otherwise, the library will perform operation on the original image.
+If the shorter edge size is larger than the given threshold value, the library will calculate the required height and width of the target image and shrink the image to that size before further operation. Otherwise, the library will perform the operation on the original image.
 
 ## Methods
   

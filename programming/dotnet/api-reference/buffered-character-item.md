@@ -29,7 +29,7 @@ class BufferedCharacterItem
 | [`GetImage`](#getimage) | Gets the image data of the buffered character. |
 | [`GetFeaturesCount`](#getfeaturescount) | Gets the number of features of the buffered character. |
 | [`GetFeature`](#getfeature) | Gets the feature id and value of the buffered character at the specified index. |
-| [`GetFeatures`](#getfeatures) | Gets all the features of the buffered characters. |
+| [`GetFeatures`](#getfeatures) | Gets all the features of the buffered character. |
 
 ### GetCharacter
 
@@ -93,7 +93,7 @@ Returns 0 if successful, otherwise returns a negative value.
 
 ### GetFeatures
 
-Gets all the features of the buffered characters.
+Gets all the features of the buffered character.
 
 ```csharp
 int GetFeatures(out int[] featureIds, out float[] featureValues)
