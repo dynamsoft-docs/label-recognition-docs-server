@@ -88,7 +88,7 @@ CharacterResult GetCharacterResult(int index)
 
 **Return value**
 
-Returns a `CharacterResult` object stores the result.
+Returns a `CharacterResult` object that stores the result.
 
 **See Also**
 
@@ -104,7 +104,7 @@ CharacterResult[] GetCharacterResults()
 
 **Return value**
 
-Returns a `CharacterResult` object array stores the results.
+Returns a `CharacterResult` object array that stores the results.
 
 **See Also**
 
@@ -156,11 +156,11 @@ int SetLocation(Quadrilateral location)
 
 **Parameters**
 
-`[in] location` The location of the barcode.
+`[in] location` The location of the text line.
 
 **Return value**
 
-Returns the row number of the text line.
+Returns 0 if successful, otherwise returns an error code.
 
 **See Also**
 

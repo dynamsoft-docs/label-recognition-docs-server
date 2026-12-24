@@ -240,7 +240,7 @@ Returns the cloned `RawTextLine` object.
 
 ### set_character_results
 
-Sets the character recognition results for the text line..
+Sets the character recognition results for the text line.
 
 ```python
 def set_character_results(self, char_array: List[CharacterResult]) -> int:

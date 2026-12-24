@@ -63,7 +63,7 @@ def get_features(self) -> List[Tuple[int, float]]:
 
 **Return Value**
 
-Returns a tuple list while each item contains following elements.
+Returns a tuple list where each item contains the following elements.
 - `feature_id` <*int*>: The feature id.
 - `feature_value` <*float*>: The feature value.
 

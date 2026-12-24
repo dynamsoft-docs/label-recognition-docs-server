@@ -109,11 +109,11 @@ int SetLocation(Quadrilateral location)
 
 **Parameters**
 
-`[in] location` The location of the barcode.
+`[in] location` The location of the text line.
 
 **Return value**
 
-Returns the row number of the text line.
+Returns 0 if successful, otherwise returns an error code.
 
 **See Also**
 

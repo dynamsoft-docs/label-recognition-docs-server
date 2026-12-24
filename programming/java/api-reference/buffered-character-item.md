@@ -48,23 +48,6 @@ public ImageData getImage()
 **Return Value**
 
 Returns the image data of the buffered character.
-
-**See Also**
-
-[ImageData]({{ site.dcvb_java_api }}core/basic-classes/image-data.html)
-
-### getFeatures
-
-Gets all the features formatted with id and value of the buffered character.
-
-```java
-public HashMap<Integer, Float> getFeatures()
-```
-
-**Return Value**
-
-Returns all the features as a HashMap where keys are feature IDs and values are feature values.
-
 **See Also**
 
 [ImageData]({{ site.dcvb_java_api }}core/basic-classes/image-data.html)

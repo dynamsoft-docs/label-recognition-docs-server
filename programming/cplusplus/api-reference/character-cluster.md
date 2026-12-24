@@ -32,7 +32,7 @@ class CCharacterCluster
 
 ### GetCharacter
 
-Gets the character value of the cluster
+Gets the character value of the cluster.
 
 ```cpp
 virtual char GetCharacter() const = 0;

@@ -60,7 +60,7 @@ virtual int SetLocation(const CQuadrilateral& location) = 0;
 
 **Return value**
 
-Returns 0 if success, otherwise an error code.
+Returns 0 if successful, otherwise an error code.
 
 ### GetText
 

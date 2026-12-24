@@ -95,7 +95,7 @@ virtual const CCharacterResult* GetCharacterResult(int index) const = 0;
 
 **Return value**
 
-Returns a pointer to a CCharacterResult object to store the result in.
+Returns a pointer to the CCharacterResult object at the specified index.
 
 ### GetRowNumber
 

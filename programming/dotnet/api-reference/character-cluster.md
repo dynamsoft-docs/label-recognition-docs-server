@@ -30,7 +30,7 @@ class CharacterCluster
 
 ### GetCharacter
 
-Gets the character value of the cluster
+Gets the character value of the cluster.
 
 ```csharp
 int GetCharacter()

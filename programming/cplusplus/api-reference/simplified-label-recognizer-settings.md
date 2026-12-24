@@ -107,7 +107,7 @@ int scaleDownThreshold;
 
 **Remarks**
 
-If the shorter edge size is larger than the given threshold value, the library will calculate the required height and width of the barcode image and shrink the image to that size before localization. Otherwise, the library will perform label localization on the original image.
+If the shorter edge size is larger than the given threshold value, the library will calculate the required height and width of the target image and shrink the image to that size before localization. Otherwise, the library will perform label localization on the original image.
 
 ### reserved
 

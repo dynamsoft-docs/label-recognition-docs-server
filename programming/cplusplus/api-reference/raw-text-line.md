@@ -177,7 +177,7 @@ int SetLocation(const CQuadrilateral& location)
 
 `[in] location` The location of the text line.
 
-** Return value**
+**Return value**
 
 Returns 0 if successful; otherwise returns an error code.
 

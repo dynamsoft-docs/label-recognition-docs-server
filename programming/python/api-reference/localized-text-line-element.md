@@ -62,7 +62,7 @@ def get_character_quad(self, index: int) -> Tuple[int, Quadrilateral]:
 
 **Return value**
 
-Returns a tuple containing following elements:
+Returns a tuple containing the following elements:
 - `error_code` <*int*>: The error code indicating the status of the operation.
 - `quad` <*Quadrilateral*>: The quadrilateral of the character.
 

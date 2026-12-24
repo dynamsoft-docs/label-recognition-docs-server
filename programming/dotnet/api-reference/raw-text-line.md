@@ -111,7 +111,7 @@ CharacterResult[] GetCharacterResults()
 
 **Return value**
 
-Returns a `CharacterResult` object array stores the results.
+Returns a `CharacterResult` object array that stores the results.
 
 **See Also**
 
