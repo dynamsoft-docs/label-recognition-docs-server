@@ -27,6 +27,7 @@ class LocalizedTextLineElement(RegionObjectElement)
 | [`get_character_quads_count`](#get_character_quads_count) | Gets the number of character quads in the text line.|
 | [`get_character_quad`](#get_character_quad) | Gets the quadrilateral of a specific character in the text line. |
 | [`get_row_number`](#get_row_number) | Gets the row number of the text line. |
+| [`set_location`](#set_location) | Sets the location of the localized text line element. |
 
 ### \_\_init\_\_
 
@@ -77,3 +78,19 @@ def get_row_number(self) -> int:
 **Return value**
 
 Returns the row number of the text line.
+
+### set_location
+
+Sets the location of the localized text line element.
+
+```python
+def set_location(self, location: Quadrilateral) -> int:
+```
+
+**Parameters**
+
+`location` The location of the localized text line element.
+
+**Return Value**
+
+Returns 0 if successful, otherwise returns an error code.

@@ -32,6 +32,7 @@ class RecognizedTextLineElement(RegionObjectElement)
 | [`get_specification_name`](#get_specification_name) | Gets the name of the text line specification that generated this element. |
 | [`get_raw_text`](#get_raw_text) | Gets the recognized raw text, excluding any concatenation separators. |
 | [`set_text`](#set_text) | Sets the recognized text. |
+| [`set_location`](#set_location) | Sets the location of the recognized text line element. |
 
 ### \_\_init\_\_
 
@@ -144,4 +145,20 @@ def set_text(self, text: str) -> None:
 **Parameters**
 
 `text` The text to be set.
+
+### set_location
+
+Sets the location of the recognized text line element.
+
+```python
+def set_location(self, location: Quadrilateral) -> int:
+```
+
+**Parameters**
+
+`location` The location of the recognized text line element.
+
+**Return Value**
+
+Returns 0 if successful, otherwise returns an error code.
 
