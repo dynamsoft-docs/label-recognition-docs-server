@@ -97,23 +97,19 @@ void RemoveAllRecognizedTextLines()
 Removes the recognized text line at the specified index.
 
 ```csharp
-int RemoveRecognizedTextLine(int index)
+void RemoveRecognizedTextLine(int index)
 ```
 
 **Parameters**
 
 `[in] index` The index of the recognized text line to remove.
 
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
-
 ### AddRecognizedTextLine
 
 Adds a recognized text line.
 
 ```csharp
-int AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
+void AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
 ```
 
 **Parameters**
@@ -121,10 +117,6 @@ int AddRecognizedTextLine(RecognizedTextLineElement recognizedTextLine, double[]
 `[in] recognizedTextLine` The recognized text line to add.
 
 `[in] matrixToOriginalImage` The matrix to original image.
-
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
 
 **See Also**
 
@@ -135,7 +127,7 @@ Returns 0 if successful, otherwise returns a negative value.
 Sets the recognized text line at the specified index.
 
 ```csharp
-int SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
+void SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLine, double[] matrixToOriginalImage)
 ```
 
 **Parameters**
@@ -145,10 +137,6 @@ int SetRecognizedTextLine(int index, RecognizedTextLineElement recognizedTextLin
 `[in] recognizedTextLine` The recognized text line to set.
 
 `[in] matrixToOriginalImage` The matrix to original image.
-
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
 
 **See Also**
 

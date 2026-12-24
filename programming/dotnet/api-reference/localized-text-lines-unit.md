@@ -101,23 +101,19 @@ void RemoveAllLocalizedTextLines()
 Removes the localized text line at the specified index.
 
 ```csharp
-int RemoveLocalizedTextLine(int index)
+void RemoveLocalizedTextLine(int index)
 ```
 
 **Parameters**
 
 `[in] index` The index of the localized text line to remove.
 
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
-
 ### AddLocalizedTextLine
 
 Adds a localized text line.
 
 ```csharp
-int AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
+void AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
 ```
 
 **Parameters**
@@ -125,10 +121,6 @@ int AddLocalizedTextLine(LocalizedTextLineElement localizedTextLine, double[] ma
 `[in] localizedTextLine` The localized text line element to add.
 
 `[in] matrixToOriginalImage` The matrix to original image.
-
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
 
 **See Also**
 
@@ -139,7 +131,7 @@ Returns 0 if successful, otherwise returns a negative value.
 Sets the localized text line at the specified index.
 
 ```csharp
-int SetLocalizedTextLine(int index, LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
+void SetLocalizedTextLine(int index, LocalizedTextLineElement localizedTextLine, double[] matrixToOriginalImage)
 ```
 
 **Parameters**
@@ -149,10 +141,6 @@ int SetLocalizedTextLine(int index, LocalizedTextLineElement localizedTextLine, 
 `[in] localizedTextLine` The localized text line element to set.
 
 `[in] matrixToOriginalImage` The matrix to original image.
-
-**Return value**
-
-Returns 0 if successful, otherwise returns a negative value.
 
 **See Also**
 

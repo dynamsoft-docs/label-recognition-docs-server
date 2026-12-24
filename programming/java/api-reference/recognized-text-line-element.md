@@ -155,14 +155,10 @@ Returns the recognized raw text.
 Sets the recognized text.
 
 ```java
-public void setText(String text) throws LabelRecognizerException
+public void setText(String text)
 ```
 
 **Parameters**
 
 `text` The text to set.
-
-**Exceptions**
-
-[`LabelRecognizerException`]({{ site.dlr_java_api }}label-recognizer-exception.html)
 

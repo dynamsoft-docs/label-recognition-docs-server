@@ -24,8 +24,7 @@ class RawTextLinesUnit(IntermediateResultUnit)
 | Method | Description |
 |--------|-------------|
 | [`get_count`](#get_count) | Gets the number of raw text lines in the unit.|
-| [`get_raw_textLine`](#get_raw_textline) | Gets a raw text line.|
-| [`operator[]`](#operator) | Gets a raw text line.|
+| [`get_raw_text_line`](#get_raw_text_line) | Gets a raw text line.|
 | [`remove_all_raw_text_lines`](#remove_all_raw_text_lines) | Removes all raw text lines.|
 | [`remove_raw_text_line`](#remove_raw_text_line) | Removes the raw text line at the specified index.|
 | [`add_raw_text_line`](#add_raw_text_line) | Adds a raw text line.|
@@ -43,7 +42,7 @@ def get_count(self) -> int:
 
 Returns the number of raw text lines in the unit.
 
-### get_raw_textLine
+### get_raw_text_line
 
 Gets a raw text line.
 

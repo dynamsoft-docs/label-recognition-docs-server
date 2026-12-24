@@ -33,7 +33,7 @@ public class SimplifiedLabelRecognizerSettings
 Set the grayscale transformation modes using an [`EnumGrayscaleTransformationMode`]({{ site.dcvb_dotnet_api }}core/enum-grayscale-transformation-mode.html) array with 8 elements. View the reference page of <a href="{{ site.dcvb_parameters_reference }}image-parameter/grayscale-transformation-modes.html">`GrayscaleTransformationModes`</a> for more detail about grayscale transformation modes.
 
 ```csharp
-EnumGrayscaleEnhancementMode[] grayscaleTransformationModes;
+EnumGrayscaleTransformationMode[] grayscaleTransformationModes;
 ```
 
 ### grayscaleEnhancementModes
@@ -41,7 +41,7 @@ EnumGrayscaleEnhancementMode[] grayscaleTransformationModes;
 Set the grayscale enhancement modes using an [`EnumGrayscaleEnhancementMode`]({{ site.dcvb_dotnet_api }}core/enum-grayscale-enhancement-mode.html) array with 8 elements. View the reference page of <a href="{{ site.dcvb_parameters_reference }}image-parameter/grayscale-enhancement-modes.html">`GrayscaleEnhancementModes`</a> for more detail about grayscale enhancement modes.
 
 ```csharp
-EnumGrayscaleTransformationMode[] grayscaleEnhancementModes;
+EnumGrayscaleEnhancementMode[] grayscaleEnhancementModes;
 ```
 
 ### characterModelName

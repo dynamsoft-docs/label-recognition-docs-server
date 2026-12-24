@@ -36,7 +36,7 @@ public class RecognizedTextLinesResult : CapturedResultBase, IEnumerable<TextLin
 Gets all the text line result items.
 
 ```csharp
-TextLineResultItem GetItems()
+TextLineResultItem[] GetItems()
 ```
 
 **Return Value**

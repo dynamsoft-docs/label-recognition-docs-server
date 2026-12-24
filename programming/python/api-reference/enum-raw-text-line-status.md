@@ -13,9 +13,9 @@ codeAutoHeight: true
 ```python
 class EnumRawTextLineStatus(IntEnum):
     # Localized but recognition not performed.
-    RTLS_LOCALIZED,
+    RTLS_LOCALIZED = 0
     # Recognition failed.
-    RTLS_RECOGNITION_FAILED,
+    RTLS_RECOGNITION_FAILED = 1
     # Successfully recognized.
-    RTLS_RECOGNITION_SUCCEEDED
+    RTLS_RECOGNITION_SUCCEEDED = 2
 ```

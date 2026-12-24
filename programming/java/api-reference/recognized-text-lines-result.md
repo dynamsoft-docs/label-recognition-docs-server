@@ -113,12 +113,12 @@ Returns the count of text line result items.
 Gets the 3x3 rotation transformation matrix of the original image relative to the rotated image.
 
 ```java
-public float[] getRotationTransformMatrix()
+public double[] getRotationTransformMatrix()
 ```
 
 **Return Value**
 
-Returns a float array of length 9 which represents a 3x3 rotation matrix.
+Returns a double array of length 9 which represents a 3x3 rotation matrix.
 
 ### getErrorCode
 

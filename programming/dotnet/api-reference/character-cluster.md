@@ -33,7 +33,7 @@ class CharacterCluster
 Gets the character value of the cluster.
 
 ```csharp
-int GetCharacter()
+char GetCharacter()
 ```
 
 **Return value**
