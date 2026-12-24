@@ -33,6 +33,7 @@ public class RecognizedTextLineElement extends RegionObjectElement
 | [`getSpecificationName`](#getspecificationname) | Gets the name of the text line specification that generated this element. |
 | [`getRawText`](#getrawtext) | Gets the recognized raw text, excluding any concatenation separators. |
 | [`setText`](#settext) | Sets the recognized text. |
+| [`setLocation`](#setlocation) | Sets the location of the text line element. |
 
 ### RecognizedTextLineElement
 
@@ -162,3 +163,22 @@ public void setText(String text)
 
 `text` The text to set.
 
+### setLocation
+
+Sets the location of the text line element.
+
+```java
+public void setLocation(Quadrilateral location) throws LabelRecognizerException
+```
+
+**Parameters**
+
+`location` The location to set as a Quadrilateral object.
+
+**Exceptions**
+
+[`LabelRecognizerException`]({{ site.dlr_java_api }}label-recognizer-exception.html)
+
+**See Also**
+
+[Quadrilateral]({{ site.dcvb_java_api }}core/basic-classes/quadrilateral.html)
