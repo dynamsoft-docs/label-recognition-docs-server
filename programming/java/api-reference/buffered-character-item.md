@@ -48,6 +48,7 @@ public ImageData getImage()
 **Return Value**
 
 Returns the image data of the buffered character.
+
 **See Also**
 
 [ImageData]({{ site.dcvb_java_api }}core/basic-classes/image-data.html)
