@@ -59,11 +59,11 @@ Specifies the maximum available threads count in one label recognition task.
 
 **Value Range**
 
-[1, 256]
+[0, 256]
 
 **Default value**
 
-4
+0
 
 ### scale_down_threshold
 

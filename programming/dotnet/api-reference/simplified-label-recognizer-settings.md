@@ -70,11 +70,11 @@ int maxThreadsInOneTask;
 
 **Value Range**
 
-[1, 256]
+[0, 256]
 
 **Default value**
 
-4
+0
 
 ### scaleDownThreshold
 

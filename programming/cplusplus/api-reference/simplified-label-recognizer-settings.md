@@ -79,15 +79,15 @@ int maxThreadsInOneTask;
 
 **Value Range**
 
-[1, 256]
+[0, 256]
 
 **Default value**
 
-4
+0
 
 **Remarks**
 
-To keep a balance between speed and quality, the library concurrently runs four different threads by default.
+If the value is 0, the library chooses the number of threads automatically.
 
 ### scaleDownThreshold
 
