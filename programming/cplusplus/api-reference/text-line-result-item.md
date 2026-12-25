@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: CTextLineResultItem - Dynamsoft Label Recognizer Classes
-description: The class CTextLineResultItem of Dynamsoft Label Recognizer represents a text line result item recognized by a document layout analysis engine.
+description: The class CTextLineResultItem of Dynamsoft Label Recognizer represents a text line result item recognized by the library.
 keywords: Text line result item
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
