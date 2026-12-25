@@ -25,8 +25,8 @@ assets: /label-recognition/docs/server/assets/
 edit_icon: /label-recognition/docs/server/assets/img-icon/edit-icon.png
 smile_icon: /label-recognition/docs/server/assets/img-icon/icon-smile.png
 sad_icon: /label-recognition/docs/server/assets/img-icon/icon-sad.png
-dbr_icon: /label-recognition/docs/server/server/assets/img-icon/icon-dbr.svg
-dwt_icon: /label-recognition/docs/assets/img-icon/icon-dwt.svg
+dbr_icon: /label-recognition/docs/server/assets/img-icon/icon-dbr.svg
+dwt_icon: /label-recognition/docs/server/assets/img-icon/icon-dwt.svg
 dnt_icon: /label-recognition/docs/server/assets/img-icon/icon-dnt.svg
 
 useVersionTree: false
